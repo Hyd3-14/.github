@@ -12,7 +12,7 @@
 closes #
 
 <!-- 完了するIssueごとにclosesを書く。未完了の関連IssueはRefsと残りを書き、親Issueを一部完了だけで閉じない。Issueのない小さな変更では「なし」と書く -->
-<!-- labelに review: routine / review: human / review: decision / review: formal-verification のいずれか1つを付ける（基準は各repoの運用ドキュメント。repo-template 系は docs/operations/repo-baseline.md の「レビュー要求label」） -->
+<!-- labelに review: routine / review: human / review: decision / review: formal-verification のいずれか1つを付ける。基準は docs/operations/repo-baseline.md の「レビュー要求label」 -->
 
 ## 概要・設計判断
 
@@ -21,7 +21,7 @@ closes #
 
 ## 変更点
 
-<!-- 図、表、差分が分かる画像のいずれかを必ず1つ入れる。構造の変化は図（Mermaid、diff形式のファイルの木、呼び出しの木、疑似コード）、対応関係や数値の比較は表、画面の変化は変更前後の画像を使う。誤字修正や文言だけの小さな変更では省略してよい -->
+<!-- 図、表、差分が分かる画像のいずれかを必ず1つ入れる。構造の変化は図（Mermaid、diff形式のファイルの木、呼び出しの木、疑似コード）、対応関係や数値の比較は表を使う。誤字修正や文言だけの小さな変更では省略してよい -->
 
 -
 
@@ -29,7 +29,7 @@ closes #
 
 <!-- 自動・手動・未確認を分けて書く。実行していない検証を成功と書かない。CIの成功と、実環境での確認を区別する -->
 <!-- 複数Issueを閉じるときは、各Issueの完了条件と検証結果の対応を示す -->
-<!-- 挙動を変えた場合は、変更前と変更後を並べる。画面を変えた場合は、変更前後のスクリーンショットと確認した画面幅を添える -->
+<!-- 挙動を変えた場合は、変更前と変更後を並べる -->
 
 - 自動:
 - 手動:
